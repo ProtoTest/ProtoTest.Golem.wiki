@@ -1,1 +1,1 @@
-Welcome to the ProtoTest.Golem wiki!!
+Welcome to the ProtoTest.Golem wiki!

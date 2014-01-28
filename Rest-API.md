@@ -3,7 +3,19 @@ Golem includes an API built to execute and validate REST requests.  It is built 
 
 # The Verbs:
 ## Given :
-The Given object contains function to set all request information: the Url, Verb, Headers and Body can all be set.  
+The Given object contains function to set all request information: the Url, Verb, Headers and Body can all 
+be set. 
+* public When When;
+* public Given And;
+* public Given Token(string token, string value)
+* public Given Resource(string resource)
+* public Given Header(string name, string value)
+* public Given Domain(string domain)
+* public Given Paramater(string name, string value)
+* public Given File(string filePath)
+* public Given Body(string bodyString)
+* public Given Cookie(string name, string value)
+
 ## When : 
 The When object contains methods that will physically call the Service we are testing. 
 ## Then : 
@@ -55,7 +67,6 @@ And a test that uses the extension method.  You can see we store the customerID 
                 Then.Verify().ResponseCode(HttpStatusCode.OK);
         }
 ```
-
 
 
 

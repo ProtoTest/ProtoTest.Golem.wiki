@@ -45,7 +45,7 @@ An extension method to get a customer ID :
         }
     }
 ```
-And a test that uses the extension method : 
+And a test that uses the extension method.  You can see we store the customerID to a variable called CustomerId and we can reference that later in our test: 
 ```C#
         [Test]
         public void TestExtension()

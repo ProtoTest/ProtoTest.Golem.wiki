@@ -18,8 +18,7 @@ The Then object contains methods for dealing with the response.  It contains met
             string id = Given.Domain("http://www.thomas-bayer.com")
                  .When.Get("/sqlrest/CUSTOMER")
                  .Then.GetStringFromBody("//CUSTOMER[10]/text()");
-
-            Given.Domain("http://www.thomas-bayer.com")
+             Given.Domain("http://www.thomas-bayer.com")
                 .When.Get("/sqlrest/CUSTOMER/" + id)
                 .Then.Verify().BodyContainsText("<ID>" + id + "</ID>");
         }

@@ -10,7 +10,21 @@ The When object contains methods that will physically call the Service we are te
 The Then object contains methods for dealing with the response.  It contains methods to get data out of the response, as well as methods to verify the response was correct.  
 
 # Example : 
-####### `Given.Domain("http://www.thomas-bayer.com").When.Get("/sqlrest/CUSTOMER/1").Then.Verify().BodyContainsText("<ID>1</ID>")`
+`    internal class Tests : RestTestBase
+    {
+        [Test]
+        public void TestGetStringFromBody()
+        {
+            string id = Given.Domain("http://www.thomas-bayer.com")
+                .When.Get("/sqlrest/CUSTOMER")
+                .Then.GetStringFromBody("//CUSTOMER[10]/text()");
+
+            Given.Domain("http://www.thomas-bayer.com")
+                .When.Get("/sqlrest/CUSTOMER/" + id)
+                .Then.Verify().BodyContainsText("<ID>" + id + "</ID>");
+        }
+    }`
+
 
 
 

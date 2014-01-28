@@ -9,8 +9,11 @@ The When object contains methods that will physically call the Service we are te
 ## Then : 
 The Then object contains methods for dealing with the response.  It contains methods to get data out of the response, as well as methods to verify the response was correct.  
 
+##Example:
+In this example I call /sqlrest/CUSTOMER to get a list of customers.  I then parse a customer id out of the body and store it to a variable.  I then use that variable in a second request to /sqlrest/CUSTOMER/ID and verify it is returning that ID's info.  
+
 ```C#
-class Test : RestTestBase
+public class Test : RestTestBase
     {
         [Test]
         public void TestGetStringFromBody()
@@ -25,7 +28,33 @@ class Test : RestTestBase
     }
 ```
 
+##Extensions:
+You can use extension methods in C# to add functions to classes.  This means you can create more complex setup routines, add include them in the Given/When/Then methods.  
 
+An extension method to get a customer ID : 
+```C#
+    public static class GivenExtensions
+    {
+        public static Given CustomerId(this Given given)
+        {
+            string id = given.Domain("http://www.thomas-bayer.com")
+                 .When.Get("/sqlrest/CUSTOMER")
+                 .Then.GetStringFromBody("//CUSTOMER[10]/text()");
+
+            return given.Token("CustomerId", id);
+        }
+    }
+```
+And a test that uses the extension method : 
+```C#
+        [Test]
+        public void TestExtension()
+        {
+            Given.CustomerId()
+                .When.Get("/sqlrest/CUSTOMER/{CustomerId}").
+                Then.Verify().ResponseCode(HttpStatusCode.OK);
+        }
+```
 
 
 

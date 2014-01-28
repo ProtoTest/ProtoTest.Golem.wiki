@@ -9,8 +9,9 @@ The When object contains methods that will physically call the Service we are te
 ## Then : 
 The Then object contains methods for dealing with the response.  It contains methods to get data out of the response, as well as methods to verify the response was correct.  
 
-# Example : 
-```class Test : RestTestBase
+```
+
+class Test : RestTestBase
     {
         [Test]
         public void TestGetStringFromBody()

@@ -52,7 +52,7 @@ namespace ProtoTest.Golem.Tests
 - Add an "Application Configuration File".  
 - Edit the App.config -> Set browser using key “Browser1” value=”Firefox”
 
-```
+```C#
 <?xml version="1.0"?>
 <configuration>
   <appSettings>
@@ -82,7 +82,7 @@ namespace ProtoTest.Golem.Tests
 - WebDriver API available through 'driver' property;
 - WaitForElements method is called when page object is instantiated.  Use it to wait for dynamic elements.
 
-```
+```C#
 using OpenQA.Selenium;
 using ProtoTest.Golem.WebDriver;
 
@@ -119,7 +119,7 @@ namespace ProtoTest.Golem.Tests.PageObjects.Google
 ####Executing on a Remote Computer
 - Modify App Config, set host to IP or Hostname of remote computer 
 
-```
+```C#
 <?xml version="1.0"?>
 <configuration>
   <appSettings>

@@ -4,25 +4,21 @@
 * Link to something
 
 
-### Current Release
+## Current Release
 * Release Notes
 * Known Issues
 
-### Getting Started
-***
+## Getting Started
 Stuff.
 
 
-### Dependencies
-***
+## Dependencies
 Stuff.
 
 
-### List of Features
-***
+## List of Features
 Stuff.
 
-### List of Commands
-***
+## List of Commands
 Stuff.
 

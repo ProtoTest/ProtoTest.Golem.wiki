@@ -46,6 +46,8 @@ namespace Golem.White.ScreenObjects.LQP
                Thread.Sleep(250);
             }
         }
+    }
+}
 ```
 
 ### Element Interaction 

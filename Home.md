@@ -5,20 +5,24 @@
 
 
 ## Current Release
+> Golem 1.0.3
+
 * Release Notes
 * Known Issues
 
-## Getting Started
-Stuff.
+### Setup
+Table - 
 
+### Getting Started
+* List of Features
+* List of Commands
+* Config Settings
 
-## Dependencies
-Stuff.
+### Under the Hood
+> Inner modules of Golem and what they do.
 
+* Dependencies
+* Stuff.
 
-## List of Features
-Stuff.
-
-## List of Commands
-Stuff.
-
+### Documentation
+> All available support documents.

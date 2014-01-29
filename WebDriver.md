@@ -15,7 +15,7 @@ Golem includes a variety of "features" that get started automatically.  For exam
 - WebDriver is available via "driver" property.
 - Paste the following code into your class file, save the project/solution, and build:
 
-```
+```C#
 using MbUnit.Framework;
 using ProtoTest.Golem.Tests.PageObjects.Google;
 using ProtoTest.Golem.WebDriver;

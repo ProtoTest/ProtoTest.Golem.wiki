@@ -27,7 +27,7 @@ using TestStack.White.UIItems.Finders;
 using TestStack.White.UIItems.ListBoxItems;
 using TestStack.White.UIItems.WindowItems;
 
-namespace Golem.White.ScreenObjects.LQP
+namespace Golem.White.ScreenObjects.Example
 {
     public class OpenFile_Dialog : BaseScreenObject
     {

@@ -12,6 +12,42 @@ private WhitePanel CrossSectionPanel = new WhitePanel(SearchCriteria.ByAutomatio
 public WhiteCheckBox Nominal = new WhiteCheckBox(SearchCriteria.ByAutomationId("displayOptions1"), CrossSectionPanel);
 ```
 
+###Example Screen Object
+Below you will notice an complete example Screen object for an Open File dialog box.  
+
+```C#
+using Gallio.Framework;
+using ProtoTest.Golem.White;
+using System;
+using System.Collections.Generic;
+using System.Threading;
+using ProtoTest.Golem.White.Elements;
+using TestStack.White.UIItems;
+using TestStack.White.UIItems.Finders;
+using TestStack.White.UIItems.ListBoxItems;
+using TestStack.White.UIItems.WindowItems;
+
+namespace Golem.White.ScreenObjects.LQP
+{
+    public class OpenFile_Dialog : BaseScreenObject
+    {
+        private static WhiteWindow OpenFileWindow = new WhiteWindow(SearchCriteria.ByText("Open"), WhiteTestBase.window, "OpenModal");
+        private WhiteButton OpenButton = new WhiteButton(SearchCriteria.ByText("Open"), OpenFileWindow);
+        private WhiteButton CancelButton = new WhiteButton(SearchCriteria.ByText("Cancel"), OpenFileWindow);
+        private WhiteComboBox FileName = new WhiteComboBox(SearchCriteria.ByText("File name:"), OpenFileWindow);
+
+        public void OpenaFile(String filepathtoOpen)
+        {
+            FileName.EditableText = filepathtoOpen;
+            OpenButton.Click();
+            List<Window> activeWindows = WhiteTestBase.app.GetWindows();
+            while (activeWindows.Count > 1)
+            {
+               Thread.Sleep(250);
+            }
+        }
+```
+
 ### Element Interaction 
 White.Elements can be interacted with as users typically would interact with their base element type.  Buttons can be clicked, TextBoxes can be read and set, and tables can be traversed and clicked on.  The actions that can be performed on an element are limited by their type.  
 

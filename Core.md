@@ -1,5 +1,5 @@
 Golem.Core
- =====
+=====
 
 ###Event driven C# Framework
 

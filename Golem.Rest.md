@@ -1,4 +1,5 @@
-# Golem.Rest
+=====
+### Golem Rest API
 Golem includes an API built to execute and validate REST requests.  It is built on top of RestSharp, and all rest sharp objects are available in the test.  It uses a BDD-style syntax: Given, When, Then.  This allows our tests to explicitly state which parts we are actually testing, and which parts are merely needed for set up.  Additional methods can be added to the Given/When/Then classes using C# Extensions, or overriding the classes.  
 
 # The Verbs:

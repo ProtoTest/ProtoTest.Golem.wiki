@@ -1,4 +1,3 @@
-Golem.WebDriver
 =====
 
 ###Selenium WebDriver C# Framework

@@ -1,4 +1,5 @@
-# Golem.White
+=====
+### Golem White API
 Golem supports creating automated tests for Windows desktop applications written in dotNet.  Golem.White is built using the TestStack.White framework.  Functionality for TestStack.White has been incorporated into Golem.White and Golem.White.Elements.  All the functionality provided by TestStack.White has been ported into Golem.  White tests are supported with the same Template design pattern that the WebDriver module uses.  Groups of functionality is divided into Screen Objects which are used by test objects to evaluate functionality of the application.  
 
 ### Screen Objects:

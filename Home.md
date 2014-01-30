@@ -4,30 +4,35 @@
 * Factoid
 * Link to something
 
-### Current Release
+###Current Release
 =====
+
 > Golem 1.0.3
 
 * Release Notes
 * Known Issues
 
-### Setup
+###Setup
 =====
+
 Table - 
 
-### Getting Started
+###Getting Started
 =====
+
 * List of Features
 * List of Commands
 * Config Settings
 
-### Under the Hood
+###Under the Hood
 =====
+
 > Inner modules of Golem and what they do.
 
 * Dependencies
 * Stuff.
 
-### Documentation
+###Documentation
 =====
+
 > All available support documents.

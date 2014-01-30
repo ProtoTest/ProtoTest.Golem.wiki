@@ -12,7 +12,7 @@ Golem has three goals:
 -	Define and enforce a standard test structure which facilitates code readability and re-use
 -	Provide features that enhance test automation such as diagnostic information (screenshots, HTTP requests, logging, etc.).
 
-####Included Features:
+###Included Features:
 -	Standard app.config file can be used to turn on/off or configure all features.  
 -	Page Object design pattern makes tests a BDD style function chain : ```GoToWebPage().LogInWithUser(“GSmith”,”Password”).GoToProfilePage().EditName(“George Smith”).LogOut();```
 -	Parallel test execution – Can execute up to 5 instances of a browser on each machine

@@ -3,8 +3,7 @@
 * Factoid
 * Link to something
 
-
-## Current Release
+### Current Release
 > Golem 1.0.3
 
 * Release Notes

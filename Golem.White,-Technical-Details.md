@@ -1,6 +1,6 @@
 =====
 
-### Screen Objects:
+### Screen Objects
 Screen Objects are created by the Automation engineer to combine similar functionality into groups that can easily be accessed by test objects.  Screen Objects consist of locating and manipulating elements such as Textboxes, ComboBoxes and other user interface properties.  Objects in the application being tested can be located using the Windows Development Kit's Inpsect.exe.
 
 Once an object in the application being tested is found and identified it can be added to the screen object class.  Golem.White.Elements must have a **TestStack.White.UIItems.Finders.SearchCriteria** object passed into when the object is instantiated. Additionally, White.Elements can have a parent object passed in as well as a string that will serve as the name of the object.

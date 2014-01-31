@@ -36,7 +36,7 @@ namespace ProtoTest.Golem.Tests
         [Test]
         public void TestGoogle()
         {
-            OpenPage<GoogleHomePage>("http://www.google.com/").SearchFor("Selenium").VerifyResult("Selenium – Web Browser Automation");
+            OpenPage<GoogleHomePage>("http://www.google.com/").SearchFor("Selenium").VerifyResult("Web Browser Automation");
         }
 	}
 }

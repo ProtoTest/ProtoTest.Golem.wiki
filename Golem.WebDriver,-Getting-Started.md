@@ -1,6 +1,7 @@
 =====
 ###Guide Navigation
 [Creating a Test](./Golem.WebDriver,-Getting-Started#Creating-a-Test)
+[Executing a Test](./Golem.WebDriver,-Getting-Started#Executing-a-Test:)
 
 ###Selenium WebDriver C# Framework
 

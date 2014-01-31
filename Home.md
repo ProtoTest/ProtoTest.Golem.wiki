@@ -17,7 +17,6 @@ Navigate the links below for all setup and execution instructions, per module.
 |[Features](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.Core,-Features)|[Technical Details](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.WebDriver,-Technical-Details)|[Technical Details](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.Rest,-Technical-Details)|[Technical Details](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.White,-Technical-Details)|
 
 ##Documentation
-* List of Commands (link)
-* Config Settings (link)
-* Test Examples (link)
-* All available support documents.
+* [List of Test Commands](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem-Test-Commands)
+* Example Config File (attachment)
+* Example Tests (attachment)

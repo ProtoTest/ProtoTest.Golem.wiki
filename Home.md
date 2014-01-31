@@ -6,14 +6,14 @@
 
 ##Current Release
 * Golem 1.0.11
-* Release Notes and Known Issues (link)
+* [Release Notes and Known Issues](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Current-Release)
 
 ##Getting Started
 Navigate the links below for all setup and execution instructions, per module.
 
-|Golem.Core|Golem.Rest|Golem.WebDriver|Golem.White|
+|Golem.Core|Golem.WebDriver|Golem.Rest|Golem.White|
 |---|---|---|---|
-|Getting Started (link)|Getting Started (link)|Getting Started (link)|Getting Started (link)|
+|Getting Started (link)|[Getting Started](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.WebDriver,-Getting-Started)|[Getting Started](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.Rest,-Getting-Started)|[Getting Started](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.White,-Getting-Started)|
 |Technical Details|Technical Details|Technical Details|Technical Details|
 
 

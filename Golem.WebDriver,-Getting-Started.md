@@ -1,4 +1,6 @@
 =====
+###Guide Navigation
+[Creating a Test](./Golem.WebDriver,-Getting-Started#Creating-a-Test)
 
 ###Selenium WebDriver C# Framework
 
@@ -7,7 +9,7 @@ By default, the framework will automatically launch Firefox on your local browse
 
 Golem includes a variety of "features" that get started automatically.  For example, having each WebDriver command written to the test log.  
 
-#### Creating a Test
+####Creating a Test
 - Create a new Class Library File -> New -> Project -> Class Library.
 - Right click on references -> Manage NuGet Packages
 - Add Package “ProtoTest.Golem”. 

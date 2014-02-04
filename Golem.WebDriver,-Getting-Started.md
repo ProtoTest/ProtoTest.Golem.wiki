@@ -58,7 +58,7 @@ namespace ProtoTest.Golem.Tests
    </appSettings>
 </configuration>
 ```
-- Execute Test - > Should open Firefox instead of Chrome.  
+- Execute Test > Should open Firefox instead of Chrome.  
 - Supports Firefox, Chrome, IE, Safari, HtmlUnit, and Android (remote only)
 
 #### Through code: 
@@ -76,7 +76,7 @@ namespace ProtoTest.Golem.Tests
 ### Executing a Test
 #### From Within Visual Studio:
 - TestDriven.net plugin is required
-- Right Click on Test - > Run Test (Should open browser and close it)
+- Right Click on Test > Run Test (Should open browser and close it)
 - Right Click on Class or project to run all tests within.
 
 #### From Gallio Icarus:

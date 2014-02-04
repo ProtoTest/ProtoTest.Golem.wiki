@@ -18,8 +18,8 @@ Golem includes a variety of features that can globally enabled for every test. F
 =====
 
 ###Creating a Test
-- Create a new Class Library File -> New -> Project -> Class Library.
-- Right click on references -> Manage NuGet Packages
+- Create a new Class Library File > New > Project > Class Library.
+- Right click on references > Manage NuGet Packages
 - Add Package “ProtoTest.Golem”. 
 - WebDriver is available via "driver" property.
 - Paste the following code into your class file, save the project/solution, and build:
@@ -58,7 +58,7 @@ namespace ProtoTest.Golem.Tests
    </appSettings>
 </configuration>
 ```
-- Execute Test > Should open Firefox instead of Chrome.  
+- Execute Test - Should open Firefox instead of Chrome.  
 - Supports Firefox, Chrome, IE, Safari, HtmlUnit, and Android (remote only)
 
 #### Through code: 

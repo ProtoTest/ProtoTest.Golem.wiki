@@ -11,9 +11,9 @@
 
 Selenium WebDriver is collection of language specific bindings used to drive browser actions natively the way a real user would.  Combined with the Golem’s Core functionality, you now have a powerful tool to create and execute robust, browser-based test automation scripts.
 
-By default, the framework will automatically launch Firefox on your local browser before each test, and instantiates a WebDriver instance.  Controlling which browsers to use, can easily be modified via the Config class, or an App.Config file. 
+By default, the framework will automatically launch Firefox on your local browser before each test, and instantiates a WebDriver instance.  The Config class or an App.Config file can be used to control which browsers are used during testing. 
 
-Golem includes a variety of "features" that get started automatically.  For example, having each WebDriver command written to the test log.  
+Golem includes a variety of features that can globally enabled for every test. For example, having each WebDriver command written to the test log.  
 
 =====
 

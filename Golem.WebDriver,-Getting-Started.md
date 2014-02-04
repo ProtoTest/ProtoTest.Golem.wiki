@@ -18,10 +18,10 @@ Golem includes a variety of features that can globally enabled for every test. F
 =====
 
 ###Creating a Test
-- Create a new Class Library File > New > Project > Class Library.
-- Right click on references > Manage NuGet Packages
-- Add Package “ProtoTest.Golem”. 
-- WebDriver is available via "driver" property.
+- Create a new Class Library by selecting File > New > Project > Class Library.
+- Right click on References > Manage NuGet Packages
+- Add package “ProtoTest.Golem”. 
+- Use the "driver." property to use a direct WebDriver command. 
 - Paste the following code into your class file, save the project/solution, and build:
 
 ```

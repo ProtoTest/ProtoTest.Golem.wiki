@@ -9,7 +9,7 @@
 
 ###Selenium WebDriver C# Framework
 
-Selenium WebDriver is collection of language specific bindings used to drive browser actions natively the way a real user would.  Combined with the Golem’s Core functionality, you now have a powerful tool to create, and execute, robust, browser-based test automation scripts.
+Selenium WebDriver is collection of language specific bindings used to drive browser actions natively the way a real user would.  Combined with the Golem’s Core functionality, you now have a powerful tool to create, and execute robust, browser-based test automation scripts.
 
 By default, the framework will automatically launch Firefox on your local browser before each test, and instantiates a WebDriver instance.  Controlling which browsers to use, can easily be modified via the Config class, or an App.Config file. 
 

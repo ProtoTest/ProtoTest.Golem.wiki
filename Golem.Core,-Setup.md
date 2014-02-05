@@ -8,8 +8,8 @@ Golem test suites are structured as typical unit tests. Each test is marked with
 Further, since Golem is event-driven, there are a variety of events that get triggered automatically. In your test class you can define methods that are called when these events are fired.
 
 Golem has three goals: 
--	Simplify the design and coding costs of automation test suites by providing enhanced API’s and an intelligently designed library
--	Define and enforce a standard test structure which facilitates code readability and re-use
+-	Simplify the design and coding costs of automation test suites by providing enhanced API’s and an intelligently designed library.
+-	Define and enforce a standard test structure which facilitates code readability and re-use.
 -	Provide features that enhance test automation such as diagnostic information (screenshots, HTTP requests, logging, etc.).
 
 ###Getting Started With ProtoTest.Golem: 

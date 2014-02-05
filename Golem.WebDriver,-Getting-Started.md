@@ -47,7 +47,7 @@ namespace ProtoTest.Golem.Tests
 ### Configuring Tests
 
 #### Through an App.Config:
-- Add an "Application Configuration File".  
+- Add an "Application Configuration File" 
 - Edit the App.config -> Set browser using key “Browser1” value=”Firefox”
 
 ```
@@ -58,7 +58,7 @@ namespace ProtoTest.Golem.Tests
    </appSettings>
 </configuration>
 ```
-- Execute Test - Should open Firefox instead of Chrome.  
+- Execute Test - Should open Firefox instead of Chrome  
 - Supports Firefox, Chrome, IE, Safari, HtmlUnit, and Android (remote only)
 
 #### Through code: 
@@ -77,13 +77,13 @@ namespace ProtoTest.Golem.Tests
 #### From Within Visual Studio:
 - TestDriven.net plugin is required
 - Right Click on Test > Run Test (Should open browser and close it)
-- Right Click on Class or project to run all tests within.
+- Right Click on Class or project to run all tests within
 
 #### From Gallio Icarus:
 - Open Gallio Icarus
-- Click "Add" and navigate to our ProjectName.dll file located in the /bin/release or /bin/debug/ directory.
-- Select tests to execute.
-- Click Run.
+- Click "Add" and navigate to our ProjectName.dll file located in the /bin/release or /bin/debug/ directory
+- Select tests to execute
+- Click Run
 
 ####Executing on a Remote Computer:
 - Modify App Config, set host to IP or Hostname of remote computer 

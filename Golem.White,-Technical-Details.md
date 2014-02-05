@@ -12,7 +12,7 @@ public WhiteCheckBox Nominal = new WhiteCheckBox(SearchCriteria.ByAutomationId("
 ```
 
 ### Example Screen Object
-Below you will notice an complete example Screen object for an Open File dialog box.  
+Below you will notice an complete example Screen Object for an Open File dialog box.  
 
 ```C#
 using Gallio.Framework;

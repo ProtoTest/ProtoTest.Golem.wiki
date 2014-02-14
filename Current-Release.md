@@ -2,9 +2,7 @@
 
 ###Golem 1.0.11 Release Notes:
 
-Stuff
+* Coming Soon!
 
 ###Known Issues:
-* Item
-* Item
-* Item
+* [Golem Issues Page](https://github.com/ProtoTest/ProtoTest.Golem/issues)

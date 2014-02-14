@@ -5,6 +5,5 @@
 * Coming Soon!
 
 ###Known Issues:
-* [Golem Issues Page](https://github.com/ProtoTest/ProtoTest.Golem/issues
+* [Golem Issues Page](https://github.com/ProtoTest/ProtoTest.Golem/issues)
 
-.

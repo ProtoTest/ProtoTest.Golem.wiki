@@ -18,5 +18,5 @@ Navigate the links below for all setup and execution instructions, per module.
 
 ##Documentation
 * [List of Test Commands](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem-Test-Commands)
-* Example Config File (attachment)
-* Example Tests (attachment)
+* [Example Config File](https://github.com/ProtoTest/ProtoTest.Golem/blob/master/ProtoTest.Golem/App.config)
+* [Example Tests](https://github.com/ProtoTest/ProtoTest.Golem/tree/master/ProtoTest.Golem/Tests)

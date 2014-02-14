@@ -4,7 +4,7 @@ See the [API Documentation](http://prototest.github.io/ProtoTest.Golem/doc/html/
 
 ### Test with WebDriver
 * [The "Element" class](http://prototest.github.io/ProtoTest.Golem/doc/html/class_proto_test_1_1_golem_1_1_web_driver_1_1_element.html) provides methods for manipulating Selenium-WebDriver (browser tests).
-* Your test suite should be an MBunit style class that implements [TestBase](http://prototest.github.io/ProtoTest.Golem/doc/html/class_proto_test_1_1_golem_1_1_core_1_1_test_base.html).
+* Your test suite should be an MBunit style class that implements [WebDriverTestBase](http://prototest.github.io/ProtoTest.Golem/doc/html/class_proto_test_1_1_golem_1_1_web_driver_1_1_web_driver_test_base.html).
 
 ### Test with Appium
 * [The "TouchCommands" class](http://prototest.github.io/ProtoTest.Golem/doc/html/class_proto_test_1_1_golem_1_1_appium_1_1_appium_touch_commands.html) provides methods for manipulating Appium (native/hybrid app tests).

@@ -20,10 +20,17 @@ http://www.microsoft.com/en-us/download/details.aspx?id=8279
 Alternatively, ProtoTest has tools available that will inspect an application and build xPath locators for elements automatically.  To get access to these custom tools, please contact sales@prototest.com.
 
 =====
-###Building Locators with xPath
+###Finding Elements with xPath
 Using inspect.exe, provided by the Windows SDK, users can view the application under test during run time.  Seen here, users can view an application tree.
 
 ![Inspect.exe](http://i.imgur.com/1tfPlYj.jpg)
+
+In our example, we can see that MSPaint allows for Windows UI automation, because we can see the application tree.  We can build an xPath locator for the Help button in the 'Ribbon' pane.  The xPath for this button would be:
+```
+Untitled - Paint/UIRibbonDockTop/Ribbon/Ribbon/{BLANK}/Ribbon/Help
+```
+
+The {BLANK} text needs to be put in the xPath when the UI automation element does not have a name.  This can be configured, but there always must be a value present for {BLANK}.  
 
 =====
 
@@ -41,12 +48,12 @@ using ProtoTest.Golem.WebDriver;
 
 namespace ProtoTest.Golem.Tests
 {
-    class Test : WebDriverTestBase
+    class Test : PurpleTestBase
     {
         [Test]
-        public void TestGoogle()
+        public void TestPaint()
         {
-            OpenPage<GoogleHomePage>("http://www.google.com/").SearchFor("Selenium").VerifyResult("Web Browser Automation");
+            MSPaint_6.PaintWindow().PaintText("ProtoTest Purple");
         }
 	}
 }
@@ -58,26 +65,37 @@ namespace ProtoTest.Golem.Tests
 
 #### Through an App.Config:
 - Add an "Application Configuration File" 
-- Edit the App.config -> Set browser using key “Browser1” value=”Firefox”
+- The following settings can be configured:
 
 ```
 <?xml version="1.0"?>
 <configuration>
   <appSettings>
-    <add key="Browser1" value="Firefox"/>
+     <add key="AppPath" value="%windir%\\system32\\mspaint.exe"/>
+    <add key="ProcessName" value="Paint"/>
+    <add key="Purple_WindowTitle" value="Untitled - Paint"/>
+    <add key="Purple_BlankValue" value="!BLANK!"/>
+    <add key="Purple_Delimiter" value="/"/>
+    <add key="Purple_ValueDelimiterStart" value="{"/>
+    <add key="Purple_ValueDelimiterEnd" value="}"/>
+    <add key="Purple_ElementWaitTimeOutSeconds" value="30"/>
    </appSettings>
 </configuration>
 ```
-- Execute Test - Should open Firefox instead of Chrome  
-- Supports Firefox, Chrome, IE, Safari, HtmlUnit, and Android (remote only)
+
+
 
 #### Through code: 
 ```
 [FixtureInitializer]
         public void init()
         {
-            Config.Settings.httpProxy.startProxy = false;
-            Config.Settings.httpProxy.useProxy = false;
+            Config.Settings.purpleSettings.Purple_windowTitle = "Untitled - Paint";
+            Config.Settings.purpleSettings.ProcessName = "Paint";
+            Config.Settings.purpleSettings.Purple_blankValue = "!BLANK!";
+            Config.Settings.purpleSettings.Purple_Delimiter = "/";
+            Config.Settings.purpleSettings.appPath = "%windir%\\system32\\mspaint.exe";
+            Config.Settings.purpleSettings.Purple_ElementTimeoutWaitSeconds = 30;
         }
 ```
 

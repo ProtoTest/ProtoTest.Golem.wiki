@@ -113,16 +113,3 @@ namespace ProtoTest.Golem.Tests
 - Select tests to execute
 - Click Run
 
-####Executing on a Remote Computer:
-- Modify App Config, set host to IP or Hostname of remote computer 
-
-```C#
-<?xml version="1.0"?>
-<configuration>
-  <appSettings>
-    <add key="Browser1" value="Chrome"/>
-    <add key="RunOnRemoteHost" value="True"/>
-    <add key="HostIp" value="10.10.1.151"/>
-   </appSettings>
-</configuration>
-```

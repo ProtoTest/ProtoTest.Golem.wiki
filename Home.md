@@ -14,7 +14,7 @@ Navigate the links below for all setup and execution instructions, per module.
 |Golem.Core|Golem.WebDriver|Golem.Rest|Golem.WindowsUI|
 |---|---|---|---|
 |[Setup](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.Core,-Setup)|[Getting Started](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.WebDriver,-Getting-Started)|[Getting Started](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.Rest,-Getting-Started)|[Getting Started](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.Purple---Windows-UI-Automation-Component---Getting-Started)|
-[Features](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.Core,-Features)|[Technical Details](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.WebDriver,-Technical-Details)|[Technical Details](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.Rest,-Technical-Details)|[Technical Details](http://www.google.com)
+[Features](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.Core,-Features)|[Technical Details](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.WebDriver,-Technical-Details)|[Technical Details](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.Rest,-Technical-Details)|[Technical Details](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.Purple-Technical-Information)
 
 ##Documentation
 * [Golem API Documentation](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem-Documentation)

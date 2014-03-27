@@ -31,7 +31,7 @@ Golem Windows UI Automation framework, otherwise known as Golem.Purple, REQUIRES
 
 =====
 
-###Building a new Page Object
+###Building a new Screen Object
 - Look in the Tests/PageObjects directory in the Golem repository for examples
 - Screen Objects Inherit BaseScreenObject
 - AutomationElement API available through PurpleElement Property.

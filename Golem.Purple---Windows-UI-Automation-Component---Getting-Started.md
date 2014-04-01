@@ -1,6 +1,6 @@
 =====
 
-###Golem.Purple - Windows UI Automation Framework in C#
+###Golem.Purple - Windows UI Automation Framework in CSharp
 
 Golem.Purple is a component of Golem that uses Microsoft's Windows UI automation libraries. Golem wraps around the Windows UI automation packages to make the task of automating your WinForm, WPF or Silverlight application easier.  
 

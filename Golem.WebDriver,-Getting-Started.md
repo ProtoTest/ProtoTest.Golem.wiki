@@ -62,7 +62,6 @@ namespace ProtoTest.Golem.Tests
 	}
 }
 ```
-
 =====
 
 ### Configuring Tests

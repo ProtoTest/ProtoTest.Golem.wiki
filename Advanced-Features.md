@@ -51,7 +51,7 @@ var entries = proxy.FilterEntries("www.google.com");
 Full code example available in the Tests folder.
 
 ###Verifications and Waiting
-Golem includes the ability to perform Waits and Verifications.  The two are identical, except that a Wait that fails will terminate the test, and a Verification will be logged and the test will continue.  By default, Golem will wait for an amount of time equal to the Config setting ElementTimeoutSec.  
+Golem includes the ability to perform Waits and Verifications.  The two are identical, except that a Wait that fails will terminate the test, and a Verification will be logged with a screenshot and the test will continue.  This allows multiple errors to be logged for a single run.  By default, Golem will wait for an amount of time equal to the Config setting ElementTimeoutSec.  
 
 A custom Verification can be added using the TestBase.AddVerificationError() method.  If no image is passed in a new screenshot will be taken.  
 ```C#
@@ -102,6 +102,11 @@ The image is analyzed in 256 sections.  Fuzziness is the difference each section
 searchField.Verify().Image(70,.05);
 ```
 
+###Slowing down the tests
+If you want to slow down the rate of test execution, a sleep can be performed between each driver command : 
+```C#
+<add key="CommandDelayMs" value="500" />
+```
 
 
 

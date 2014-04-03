@@ -44,7 +44,6 @@ namespace ProtoTest.Golem.Tests
 
 A new instance of WebDriver is provided for you.  By default the framework will try to launch a Chrome browser.  
 ```C#
-```
 using MbUnit.Framework;
 using OpenQA.Selenium;
 

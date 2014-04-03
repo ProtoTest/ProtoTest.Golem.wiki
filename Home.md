@@ -20,5 +20,7 @@ Navigate the links below for all setup and execution instructions, per module.
 * [Golem API Documentation](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem-Documentation)
 * [Example Config File](https://github.com/ProtoTest/ProtoTest.Golem/blob/master/ProtoTest.Golem/App.config)
 * [Example Tests](https://github.com/ProtoTest/ProtoTest.Golem/tree/master/ProtoTest.Golem/Tests)
+* [Advanced Features](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Advanced-Features)
+* [Data Driven Testing](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Data-Driven-Testing)
 
 =====

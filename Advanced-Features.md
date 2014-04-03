@@ -152,3 +152,34 @@ public void TestXml([Bind("@term")]string search, [Bind("@result")]string result
      OpenPage<GoogleHomePage>("http://www.google.com/").SearchFor(search).VerifyResult(result);
 }
 ```
+
+The last option for DDT is to use a [Factory].  A Factory is another method, that returns a list of items.  This list could be anything we want, including a complex object.  If a factory is used on a test method, the test will be repeated once per item in the list.  If a Factory is used on a class property the entire class will be repeated once per item.  
+
+In this example I define a class called Search.  I use this just to store data.  
+```C#
+public class Search
+{
+   public string term;
+   public string result;
+}
+```
+
+Now I define my test method, and tell it that i'm using a method called GetDataList().  The GetDataList method returns a list of Search classes, passed into the parameter, and the test is repeated once each. 
+```C# 
+[Test,Factory("GetDataList")]
+ public void TestFactory(Search search)
+ {
+    OpenPage<GoogleHomePage>("http://www.google.com/").SearchFor(search.term).VerifyResult(search.result);
+ }
+```
+
+Here is my Factory method that gets called.  It returns a list of two Search classes.  
+```C#
+public List<Search> GetDataList()
+{
+   List<Search> searches = new List<Search>();
+   searches.Add(new Search() { term = "WebDriver", result = "Selenium WebDriver" });
+   searches.Add(new Search() { term = "Appium", result = "Appium: Mobile App Automation Made Awesome." });
+   return searches;
+}
+```

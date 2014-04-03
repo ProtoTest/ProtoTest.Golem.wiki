@@ -12,6 +12,15 @@ Multiple tests can be executed simultaneously using the [Parallelizable] attribu
 The number of simultaneous threads must be set in the config.  I don't recommend going over 5 when running locally : 
 In the App.Config :
 ```C# <add key="DegreeOfParallelism" value="5" />```
+And now our code : 
+```C#
+[Test, Parallelizable,ThreadedRepeat(5)]
+        public void TestThreadedRepeat()
+        {
+          OpenPage<GoogleHomePage>("http://www.google.com");
+          Assert.AreEqual(testDataCollection.Count,5);
+        }
+```
 
 ###HTTP Proxy
 Golem includes a HTTP proxy, BrowserMob.  It uses this proxy to capture HTTP traffic, and includes the .har file in the report.  It also includes various methods for validating HTTP traffic.  This is useful for testing services like Omniture or Google Analytics 

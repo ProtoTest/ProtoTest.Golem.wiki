@@ -108,5 +108,10 @@ If you want to slow down the rate of test execution, a sleep can be performed be
 <add key="CommandDelayMs" value="500" />
 ```
 
+###Slowing down the tests
+If you want to slow down the rate of test execution, a sleep can be performed between each driver command : 
+```C#
+<add key="CommandDelayMs" value="500" />
+```
 
 

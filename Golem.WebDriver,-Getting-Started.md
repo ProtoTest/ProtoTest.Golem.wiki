@@ -44,7 +44,6 @@ class Test : WebDriverTestBase
 }
 ```
 
-
 In addition, the framework is built to support the page object design pattern.  Our tests should be written using a nice clean syntax to make them easy to read and maintain
 ```C#
 using MbUnit.Framework;
@@ -84,6 +83,7 @@ namespace ProtoTest.Golem.Tests
 - Supports Firefox, Chrome, IE, Safari, HtmlUnit, and Android (remote only)
 
 #### Through code: 
+Any Config value can be set either in the App.Config file, or directly in code.  This means you can override the global setting temporarily, and change it back later.  
 ```
 [FixtureInitializer]
         public void init()

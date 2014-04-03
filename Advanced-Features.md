@@ -15,7 +15,27 @@ In the App.Config :
 
 ###HTTP Proxy
 Golem includes a HTTP proxy, BrowserMob.  It uses this proxy to capture HTTP traffic, and includes the .har file in the report.  It also includes various methods for validating HTTP traffic.  This is useful for testing services like Omniture or Google Analytics 
+The proxy can be turned on using the following options : 
 ```C#
+<add key="StartProxy" value="True" />
+<add key="UseProxy" value="True" />
+```
+The ports can be configured as such : 
 
+```C#
+<add key="ProxyPort" value="18881" />
+<add key="ProxyServerPort" value="18880" />
 ```
 
+Traffic can be validated using the 'proxy' object's 'VerifyRequestMade' method included in the test : 
+```C#
+proxy.VerifyRequestMade("http://www.google.com/");
+```
+
+Or it can be gotten using the "FilterEntries" method : 
+```C#
+var entries = proxy.FilterEntries("www.google.com");
+```
+Full code example available in the Tests folder.
+
+###

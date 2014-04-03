@@ -108,10 +108,47 @@ If you want to slow down the rate of test execution, a sleep can be performed be
 <add key="CommandDelayMs" value="500" />
 ```
 
-###Slowing down the tests
-If you want to slow down the rate of test execution, a sleep can be performed between each driver command : 
+###Data Driven Testing
+MbUnit contains a number of data driven testing attributes.  This allows us to repeat any [Test] for a wide range of data permutations.  When using these attributes, remember each test will be repeated in its entirety, so make sure to return to the original state at the end of each test.  
+
+Code examples of data driven tests are in the /Tests/TestDDT.cs file.  
+
+If I want to repeat a test multiple times, and the data can be hard-coded into my class, I can use [Row(param1, param2, etc] attribute.  The Row() method can include as many parameters as I want, and each is passed into the test method through a parameter.  
 ```C#
-<add key="CommandDelayMs" value="500" />
+[Row("Selenium","Selenium - Web Browser Automation")]
+[Row("ProtoTest", "ProtoTest « Beyond Bugs")]
+[Row("WebDriver", "Selenium - Web Browser Automation")]
+[Test]
+public void TestRowData(string term, string result)
+{
+   OpenPage<GoogleHomePage>("http://www.google.com/").SearchFor(term).VerifyResult(result);
+}
 ```
 
+However if the test data set is very large, or if it needs to be maintained outside of the code we need to use a Csv or Xml file.  The [CsvData] works the same as a Row, except that we pass in the location of the file.  The test method must include a parameter for each column, and the test is automatically repeated once for each row in the file.  Please note the file path is relative, this means that my .csv file must be copied to the output directory on build.  Edit the file's properties and mark it to copy to output directory.  
+```C#
+[CsvData(FilePath = ".\\Tests\\Data\\Data.csv", HasHeader = true)]
+[Test]
+public void TestCSV(string term, string result)
+{
+    OpenPage<GoogleHomePage>("http://www.google.com/").SearchFor(term).VerifyResult(result);
+}
+```
 
+The XmlData attribute works very similarly to the CsvData.  Our test method contains parameters, just as before.  However because an Xml Document can have any format we want, we need to tell it what nodes to repeat on.  We do this using an xpath expression.  The tests will automatically repeat once for each item that matches the xpath.  In addition, we have to tell it what parts of the Xml document get passed into each parameter.  We do this using the @Bind attribute.  
+Using this Xml File : 
+```C#
+<Searches>
+  <Search term="Selenium" result="Selenium - Web Browser Automation"/>
+  <Search term="prototest" result="ProtoTest « Beyond Bugs"/>
+</Searches>
+```
+This test will repeat twice, once per Search node.
+```C#
+[XmlData("//Search",FilePath = ".\\Tests\\Data\\SearchData.xml")]
+[Test]
+public void TestXml([Bind("@term")]string search, [Bind("@result")]string result)
+{
+     OpenPage<GoogleHomePage>("http://www.google.com/").SearchFor(search).VerifyResult(result);
+}
+```

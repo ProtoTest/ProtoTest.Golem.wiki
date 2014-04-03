@@ -50,6 +50,41 @@ var entries = proxy.FilterEntries("www.google.com");
 ```
 Full code example available in the Tests folder.
 
+###Verifications and Waiting
+Golem includes the ability to perform Waits and Verifications.  The two are identical, except that a Wait that fails will terminate the test, and a Verification will be logged and the test will continue.  By default, Golem will wait for an amount of time equal to the Config setting ElementTimeoutSec.  
+
+A custom Verification can be added using the TestBase.AddVerificationError() method.  If no image is passed in a new screenshot will be taken.  
+```C#
+ TestBase.AddVerificationError("This is a failure message");
+```
+In addition verifications can be done using the driver object : 
+```C#
+driver.VerifyElementVisible(By.Name("q"));
+driver.WaitForPresent(By.Id("id"));
+```
+Or using the IWebDriver extensions : 
+```C#
+driver.findElement(By.Name("q")).Verify().Visible();
+```
+Or using an Element;
+```C#
+ searchField.Verify().Value(searchTerm);
+```
+
+The verification can even wait for a given amount of time : 
+```C#
+ searchField.Verify(30).Visible();
+```
+The Verify() and WaitUntil() methods can be chained together:
+```C#
+ searchField.WaitUntil(30).Visible().Verify.Value(searchTerm).Click()
+```
+
+If the test should terminate, WaitUntil() can be used in place of Verify()
+```C#
+ searchField.WaitUntil(30).Visible();
+```
+
 ###Image Validations (Beta)
 Golem includes the ability to perform image based validations.  For simplicity, the functionality is built into the Element class.  Golem handles capturing, storing, and updating the images.  If no image is found on the local system, it will automatically store the live image on the next run.  In addition, all images can be updated using a Config value.  The images are saved on the filesystem using the element name, so it should be unique.  During runtime the new image is automatically scaled, so the image comparisons should work even when compared against an image of a different resolution, or rendered using a different browser or font.  
 ```C#
@@ -67,31 +102,6 @@ The image is analyzed in 256 sections.  Fuzziness is the difference each section
 searchField.Verify().Image(70,.05);
 ```
 
-###Verifications and Waiting
-Golem includes the ability to perform both terminating, and non-terminating validations.  A non-termination validation is known as a Verification.  Any Wait() command that fails will stop the test and mark it as a failure.  However a verification will fail the test but it will continue to the end with a list of all verification errors found.  Each verification error should include a log statement an a screenshot.  
-
-A custom Verification can be added using the TestBase.AddVerificationError() method.  If no image is passed in a new screenshot will be taken.  
-```C#
- TestBase.AddVerificationError("This is a failure message");
-```
-In addition verifications can be done using the driver object : 
-```C#
- driver.VerifyElementVisible(By.Name("q"));
-```
-Or using an Element, multiple can be chained together : 
-```C#
- searchField.Verify().Value(searchTerm);
-```
-
-The verification can even wait for a given amount of time : 
-```C#
- searchField.Verify(30).Visible();
-```
-
-If the test should terminate, WaitUntil() can be used in place of Verify()
-```C#
- searchField.WaitUntil(30).Visible();
-```
 
 
 

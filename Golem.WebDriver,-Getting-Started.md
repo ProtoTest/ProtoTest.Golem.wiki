@@ -24,25 +24,7 @@ Golem includes a variety of features that can globally enabled for every test. F
 - Use the "driver." property to use a direct WebDriver command
 - Paste the following code into your class file, save the project/solution, and build
 
-```
-using MbUnit.Framework;
-using ProtoTest.Golem.Tests.PageObjects.Google;
-using ProtoTest.Golem.WebDriver;
-
-namespace ProtoTest.Golem.Tests
-{
-    class Test : WebDriverTestBase
-    {
-        [Test]
-        public void TestGoogle()
-        {
-            OpenPage<GoogleHomePage>("http://www.google.com/").SearchFor("Selenium").VerifyResult("Web Browser Automation");
-        }
-	}
-}
-```
-
-A new instance of WebDriver is provided for you.  By default the framework will try to launch a Chrome browser.  
+The test class should inherit WebDriverTestBase.  Each test method should be marked with the [Test] attribute.  Each method includes the launched WebDriver object.  By default the framework will try to launch a Chrome browser.  
 ```C#
 using MbUnit.Framework;
 using OpenQA.Selenium;
@@ -59,6 +41,26 @@ class Test : WebDriverTestBase
       searchField.SendKeys("ProtoTest");
    }
 }
+}
+```
+
+
+In addition, the framework is built to support the page object design pattern.  Our tests should be written using a nice clean syntax to make them easy to read and maintain
+```C#
+using MbUnit.Framework;
+using ProtoTest.Golem.Tests.PageObjects.Google;
+using ProtoTest.Golem.WebDriver;
+
+namespace ProtoTest.Golem.Tests
+{
+    class Test : WebDriverTestBase
+    {
+        [Test]
+        public void TestGoogle()
+        {
+            OpenPage<GoogleHomePage>("http://www.google.com/").SearchFor("Selenium").VerifyResult("Web Browser Automation");
+        }
+	}
 }
 ```
 

@@ -1,4 +1,3 @@
-###Data Driven Testing
 MbUnit contains a number of data driven testing attributes.  This allows us to repeat any [Test] for a wide range of data permutations.  When using these attributes, remember each test will be repeated in its entirety, so make sure to return to the original state at the end of each test.  
 
 Code examples of data driven tests are in the /Tests/TestDDT.cs file.  

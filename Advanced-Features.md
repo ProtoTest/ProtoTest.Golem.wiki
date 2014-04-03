@@ -11,8 +11,11 @@ In your App.Config you can set as many browsers as you want.  All Tests will be 
 Multiple tests can be executed simultaneously using the [Parallelizable] attribute in MbUnit.  Each test will automatically be spun up in a separate thread, with one driver each.  The framework handles all this for you, use the driver class or Elements as normal.  Use the [DependsOn("TestName")] attribute to order test execution.  
 The number of simultaneous threads must be set in the config.  I don't recommend going over 5 when running locally : 
 In the App.Config :
-```C# <add key="DegreeOfParallelism" value="5" />```
-And now our code : 
+```C# 
+<add key="DegreeOfParallelism" value="5" />
+```
+
+And now our code.  This example just runs 5 copies of the same test simultaneously : 
 ```C#
 [Test, Parallelizable,ThreadedRepeat(5)]
         public void TestThreadedRepeat()
@@ -47,4 +50,20 @@ var entries = proxy.FilterEntries("www.google.com");
 ```
 Full code example available in the Tests folder.
 
-###
+###Image Validations (Beta)
+Golem includes the ability to perform image based validations.  For simplicity, the functionality is built into the Element class.  Golem handles capturing, storing, and updating the images.  If no image is found on the local system, it will automatically store the live image on the next run.  In addition, all images can be updated using a Config value.  The images are saved on the filesystem using the element name, so it should be unique.  During runtime the new image is automatically scaled, so the image comparisons should work even when compared against an image of a different resolution, or rendered using a different browser or font.  
+```C#
+Element searchField = new Element("SearchButton",By.Name("q"));
+searchField.Verify().Image();
+```
+Image validations are configurable as follows : 
+```C#
+<add key="UpdateImages" value="True" />
+<add key="Fuzziness" value="50" />
+<add key="Accuracy" value=".01" />
+```
+The image is analyzed in 256 sections.  Fuzziness is the difference each section can have.  Accuracy is the percentage of sections that can fail.   Each image failure should highlight the sections that don't match.  If a specific image needs to be tweaked, the fuzziness/accuracy parameters can be passed in : 
+```C#
+searchField.Verify().Image(70,'.05');
+```
+

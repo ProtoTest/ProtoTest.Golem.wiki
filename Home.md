@@ -5,7 +5,7 @@
 
 
 ##Current Release
-* Golem 1.0.11
+* Golem 1.0.14
 * [Release Notes and Known Issues](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Current-Release)
 
 ##Getting Started

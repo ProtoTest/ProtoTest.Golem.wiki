@@ -1,7 +1,7 @@
 =====
-||Welcome to the Golem Wiki|
+|Welcome to the Golem Wiki|
 |---|---|
-|![ProtoTest.com](http://prototest.com/wp-content/themes/prototest/img/logo.svg)|Golem is an oject oriented automation testing framework written in C#, created to simplify the design of enterprise-scale automation test suites. By wrapping around a number of automation tools (like Selenium-WebDriver) and Gallio/MbUnit, it provides the tester with robust, flexible Page Object design patterns. The inclusion of diagnostic features, an intelligently designed library, and enhanced APIs helps Golem address issues currently overlooked by other Frameworks. A standard test structure is used throughout to enforce the best-practices most companies need for wrangling enterprise-scale test suites.|
+|Golem is an oject oriented automation testing framework written in C#, created to simplify the design of enterprise-scale automation test suites. By wrapping around a number of automation tools (like Selenium-WebDriver) and Gallio/MbUnit, it provides the tester with robust, flexible Page Object design patterns. The inclusion of diagnostic features, an intelligently designed library, and enhanced APIs helps Golem address issues currently overlooked by other Frameworks. A standard test structure is used throughout to enforce the best-practices most companies need for wrangling enterprise-scale test suites.|
 
 
 

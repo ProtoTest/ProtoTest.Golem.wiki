@@ -31,16 +31,16 @@ using OpenQA.Selenium;
 
 namespace ProtoTest.Golem.Tests
 {
-class Test : WebDriverTestBase
-{
-   [Test]
-   public void TestGoogle()
+   class Test : WebDriverTestBase
    {
-      driver.Navigate.GoToUrl("http://www.google.com/");
-      var searchField = driver.findElement(By.Name("q"));
-      searchField.SendKeys("ProtoTest");
+      [Test]
+      public void TestGoogle()
+      {
+         driver.Navigate.GoToUrl("http://www.google.com/");
+         var searchField = driver.findElement(By.Name("q"));
+         searchField.SendKeys("ProtoTest");
+      }
    }
-}
 }
 ```
 

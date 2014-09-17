@@ -30,7 +30,7 @@ To add the NuGet dependency:
 4. In the search box in the upper right, search for "Golem".
 5. Click "Install" on the Golem search result.
 
-NuGet will download Golem and its dependencies, and configure your project to use Golem. Now you can create your page objects and test classes, and run tests. We recommend using TestDriven.net to execute test cases directly in Visual Studio.
+NuGet will download Golem and its dependencies, and configure your project to use Golem. Now you can write your page objects and test classes. See ["Golem.WebDriver Getting Started"](https://github.com/ProtoTest/ProtoTest.Golem/wiki/Golem.WebDriver,-Getting-Started) for information on starting a Selenium test.
 
 ####Updating to the latest Golem version
 Golem is continually supported with new feature additions and compatibility updates. 

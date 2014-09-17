@@ -20,14 +20,25 @@ Golem has three goals:
 - GallioBundle 3.4 (https://code.google.com/p/mb-unit/downloads/list)
 
 ####Starting a Golem project
+Golem is packaged and distributed via NuGet. To start a project using Golem, use the NuGet package manager bundled with Visual Studio Professional for C#.
+
+To add the NuGet dependency:
+
+1. Create a new C# project or open an existing one.
+2. Right click the project node, choose "Manage NuGet Packages..." to open the NuGet package manager.
+3. Click the 'Online' NuGet source from the left side of the window.
+4. In the search box in the upper right, search for "Golem".
+5. Click "Install" on the Golem search result.
+
+NuGet will download Golem and its dependencies, and configure your project to use Golem. Now you can create your page objects and test classes, and run tests. We recommend using TestDriven.net to execute test cases directly in Visual Studio.
 
 ####Updating to the latest Golem version
 Golem is continually supported with new feature additions and compatibility updates. 
 
 To update an existing project based on Golem via nuget:
 
-1. Right click the project node, choose "Manage NuGet Packages...". 
-2. The NuGet package manager will appear. On the left side, click "Updates". 
+1. Right click the project node, choose "Manage NuGet Packages..." to open the NuGet package manager.
+2. On the left side, click "Updates". 
 3. If there is a Golem update available, it will be listed. Click the "Update" button to retrieve the updated Golem version. 
 
 After the update completes, test your project to ensure it works. If you run into problems, file an issue at https://github.com/ProtoTest/ProtoTest.Golem/issues.

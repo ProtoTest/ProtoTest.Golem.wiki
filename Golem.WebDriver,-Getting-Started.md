@@ -19,7 +19,10 @@ Golem includes a variety of features that can globally enabled for every test. F
 
 ###Creating a Test
 
-The test class should inherit WebDriverTestBase.  Each test method should be marked with the [Test] attribute.  Each method includes the launched WebDriver object.  By default the framework will try to launch a Chrome browser.  
+Test classes using Golem inherit WebDriverTestBase, and test methods within the test class are marked with the [Test] attribute. The WebDriverTestBase takes care of configuring the test case and managing the Selenium WebDriver and browser lifecycles. See "Configuring Tests" below.
+
+An example test class looks like:
+
 ```C#
 using MbUnit.Framework;
 using OpenQA.Selenium;

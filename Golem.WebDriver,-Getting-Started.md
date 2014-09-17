@@ -44,7 +44,7 @@ namespace ProtoTest.Golem.Tests
 }
 ```
 
-In addition, the framework is built to support the page object design pattern.  Our tests should be written using a nice clean syntax to make them easy to read and maintain
+In addition, the framework is built to support the page object design pattern. Tests should be written with page objects which chain off each other to support tests such as the following:
 ```C#
 using MbUnit.Framework;
 using ProtoTest.Golem.Tests.PageObjects.Google;
@@ -57,7 +57,9 @@ namespace ProtoTest.Golem.Tests
         [Test]
         public void TestGoogle()
         {
-            OpenPage<GoogleHomePage>("http://www.google.com/").SearchFor("Selenium").VerifyResult("Web Browser Automation");
+            OpenPage<GoogleHomePage>("http://www.google.com/")
+               .SearchFor("Selenium")
+               .VerifyResult("Web Browser Automation");
         }
 	}
 }

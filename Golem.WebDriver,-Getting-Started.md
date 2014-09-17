@@ -44,7 +44,9 @@ namespace ProtoTest.Golem.Tests
 }
 ```
 
-In addition, the framework is built to support the page object design pattern. Tests should be written with page objects which chain off each other to support tests such as the following:
+In addition, the framework is built to support the page object design pattern. For an example of how to write a page object class, see the [GoogleHomePage class](https://github.com/ProtoTest/ProtoTest.Golem/blob/master/ProtoTest.Golem/Tests/PageObjects/Google/GoogleHomePage.cs) within the [Golem tests directory](https://github.com/ProtoTest/ProtoTest.Golem/tree/master/ProtoTest.Golem/Tests).
+
+Here's an example of a test built on top of the GoogleHomePage class:
 ```C#
 using MbUnit.Framework;
 using ProtoTest.Golem.Tests.PageObjects.Google;

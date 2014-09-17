@@ -19,7 +19,9 @@ Golem includes a variety of features that can globally enabled for every test. F
 
 ###Creating a Test
 
-Test classes using Golem inherit WebDriverTestBase, and test methods within the test class are marked with the [Test] attribute. The WebDriverTestBase takes care of configuring the test case and managing the Selenium WebDriver and browser lifecycles. See "Configuring Tests" below.
+Test classes are C# classes which contain test methods.
+
+To write a test using Golem, create a test class that inherits WebDriverTestBase, and and mark test methods with the [Test] attribute. The WebDriverTestBase takes care of configuring the test case and managing the Selenium WebDriver and browser lifecycles. See "Configuring Tests" below.
 
 An example test class looks like:
 

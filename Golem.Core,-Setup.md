@@ -19,6 +19,18 @@ Golem has three goals:
 - TestDriven.net Visual Studio plugin 
 - GallioBundle 3.4 (https://code.google.com/p/mb-unit/downloads/list)
 
+####Starting a Golem project
+
+####Updating to the latest Golem version
+Golem is continually supported with new feature additions and compatibility updates. 
+
+To update an existing project based on Golem via nuget:
+
+1. Right click the project node, choose "Manage NuGet Packages...". 
+2. The NuGet package manager will appear. On the left side, click "Updates". 
+3. If there is a Golem update available, it will be listed. Click the "Update" button to retrieve the updated Golem version. 
+
+After the update completes, test your project to ensure it works. If you run into problems, file an issue at https://github.com/ProtoTest/ProtoTest.Golem/issues.
 
 ###Things to know: 
 - C# and .Net 4.0

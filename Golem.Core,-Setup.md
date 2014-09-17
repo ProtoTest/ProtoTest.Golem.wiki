@@ -25,7 +25,7 @@ Golem is packaged and distributed via NuGet. To start a project using Golem, use
 To add the NuGet dependency:
 
 1. Create a new C# project or open an existing one.
-2. Right click the project node, choose "Manage NuGet Packages..." to open the NuGet package manager.
+2. Open the NuGet package manager by clicking "Tools" -> "NuGet Package Manager" -> "Manage NuGet Packages for Solution" in the Visual Studio menu bar.
 3. Click the 'Online' NuGet source from the left side of the window.
 4. In the search box in the upper right, search for "Golem".
 5. Click "Install" on the Golem search result.
@@ -35,9 +35,9 @@ NuGet will download Golem and its dependencies, and configure your project to us
 ####Updating to the latest Golem version
 Golem is continually supported with new feature additions and compatibility updates. 
 
-To update an existing project based on Golem via nuget:
+To update an existing project's Golem dependency to the latest version:
 
-1. Right click the project node, choose "Manage NuGet Packages..." to open the NuGet package manager.
+1. Open the NuGet package manager by clicking "Tools" -> "NuGet Package Manager" -> "Manage NuGet Packages for Solution" in the Visual Studio menu bar.
 2. On the left side, click "Updates". 
 3. If there is a Golem update available, it will be listed. Click the "Update" button to retrieve the updated Golem version. 
 

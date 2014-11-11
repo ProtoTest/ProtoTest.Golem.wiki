@@ -11,6 +11,10 @@ Golem Windows UI Automation framework, otherwise known as Golem.Purple, REQUIRES
 *     You can use MbUnit.Framework.Assert to make assertions. These will stop the test on failure.
 *     Supports data driven testing through MbUnit attributes.
 
+#####NUnit Integration
+*     You can use Nunit.Framework.Assert to make assertions. These will stop the test on failure.
+*     Supports data driven testing through NUnit attributes.
+
 #####Windows UI Automation Integration
 *     AutomationElement are supported with the respective PurpleElements class.  PurpleTextBox, PurpleButton etc.
 *     Application Under test can be attached, OR started with each test run

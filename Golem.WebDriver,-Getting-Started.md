@@ -122,4 +122,18 @@ Any Config value can be set either in the App.Config file, or directly in code. 
     <add key="HostIp" value="10.10.1.151"/>
    </appSettings>
 </configuration>
+
+####Desired Capibilities
+- Can be passed in as a single string via app.config.  The format is : "key1=value1,key2=value2,..."
+
+```C#
+<?xml version="1.0"?>
+<configuration>
+  <appSettings>
+    <add key="Browser1" value="Chrome"/>
+    <add key="Browser1Capibilities value="version=35,platform=Windows 8"/>
+    <add key="RunOnRemoteHost" value="True"/>
+    <add key="HostIp" value="10.10.1.151"/>
+   </appSettings>
+</configuration>
 ```

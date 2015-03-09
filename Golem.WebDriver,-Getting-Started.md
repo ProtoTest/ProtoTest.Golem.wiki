@@ -131,7 +131,7 @@ Any Config value can be set either in the App.Config file, or directly in code. 
 <configuration>
   <appSettings>
     <add key="Browser1" value="Chrome"/>
-    <add key="Browser1Capibilities value="version=35,platform=Windows 8"/>
+    <add key="Browser1Capibilities" value="version=35,platform=Windows 8"/>
     <add key="RunOnRemoteHost" value="True"/>
     <add key="HostIp" value="10.10.1.151"/>
    </appSettings>
